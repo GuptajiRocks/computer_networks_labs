@@ -1,0 +1,3 @@
+1. 3 Router, 3 PCs - 1941 is Router ID, PC end devices, Switch - 2960
+2. Enable the serial ports, for all routers
+3. Router to Router Connection to be established via Serial Port Only
